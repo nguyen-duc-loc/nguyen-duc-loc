@@ -1,6 +1,6 @@
 {
   "activeBadgeId": "10279006",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "badges": [
     {
       "category": "ANNUAL",
@@ -435,13 +435,16 @@
       "icon": "https://leetcode.com/static/images/badges/dcc-2026-10.png",
       "id": "10949789",
       "name": "Oct LeetCoding Challenge"
+    },
+    {
+      "category": "DCC",
+      "earnedOn": "2026-11-30",
+      "icon": "https://leetcode.com/static/images/badges/dcc-2026-11.png",
+      "id": "11044085",
+      "name": "Nov LeetCoding Challenge"
     }
   ],
   "calendar": [
-    {
-      "count": 1,
-      "date": "2025-11-30"
-    },
     {
       "count": 1,
       "date": "2025-12-01"
@@ -1889,6 +1892,14 @@
     {
       "count": 1,
       "date": "2026-11-29"
+    },
+    {
+      "count": 1,
+      "date": "2026-11-30"
+    },
+    {
+      "count": 1,
+      "date": "2026-12-01"
     }
   ],
   "contest": {
@@ -1912,7 +1923,7 @@
     },
     "medium": {
       "attempting": 1,
-      "solved": 1172,
+      "solved": 1173,
       "total": 2154
     }
   },
