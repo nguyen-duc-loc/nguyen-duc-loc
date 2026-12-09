@@ -10,6 +10,15 @@
       "name": "AWS Certified Cloud Practitioner"
     },
     {
+      "expiresOn": null,
+      "id": "0c9ebd92-149f-4005-af8d-8ae03086180d",
+      "imageUrl": "https://images.credly.com/images/252ed95c-8043-44f5-ae1f-6f5a6cf313c4/blob",
+      "issuedOn": "2026-10-20",
+      "issuer": "MongoDB",
+      "level": "Foundational",
+      "name": "Building AI Agents with MongoDB"
+    },
+    {
       "expiresOn": "2028-06-16",
       "id": "3e5121d4-834c-4349-93f7-4b668289e068",
       "imageUrl": "https://images.credly.com/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png",
@@ -26,6 +35,15 @@
       "issuer": "Amazon Web Services Training and Certification",
       "level": "Intermediate",
       "name": "AWS Certified Solutions Architect – Associate"
+    },
+    {
+      "expiresOn": null,
+      "id": "7075b85f-1005-452a-9de2-9126c2cb6b8e",
+      "imageUrl": "https://images.credly.com/images/e9c45e2a-a48e-4686-99df-7de0ccd6dae7/blob",
+      "issuedOn": "2026-07-16",
+      "issuer": "Google Cloud",
+      "level": "Advanced",
+      "name": "Deploy an Agent with Agent Development Kit (ADK)"
     },
     {
       "expiresOn": "2029-11-09",
@@ -55,6 +73,15 @@
       "name": "Associate Cloud Engineer Certification"
     },
     {
+      "expiresOn": null,
+      "id": "b063d59c-1e28-4f0a-bb6b-80a9d817ee57",
+      "imageUrl": "https://images.credly.com/images/5ad4ff7e-2c64-4458-9d1d-a43b3fa26baf/blob",
+      "issuedOn": "2026-10-20",
+      "issuer": "MongoDB",
+      "level": "Foundational",
+      "name": "SI Associate Certification Program"
+    },
+    {
       "expiresOn": "2028-04-01",
       "id": "b11d2520-6967-412a-9ada-c5f9b20f1ac0",
       "imageUrl": "https://images.credly.com/images/6f614b71-3f2e-488e-8b29-71e90d4dbf80/blob",
@@ -62,6 +89,15 @@
       "issuer": "IBM Professional Certification",
       "level": "Foundational",
       "name": "HashiCorp Certified: Terraform Associate (004)"
+    },
+    {
+      "expiresOn": null,
+      "id": "c56805a5-cd36-4edf-aa41-fac80a19833b",
+      "imageUrl": "https://images.credly.com/images/9a9bd5ca-b41b-41ed-82ad-43968d960f62/blob",
+      "issuedOn": "2026-07-16",
+      "issuer": "Google Cloud",
+      "level": "Intermediate",
+      "name": "Accelerate Development with Antigravity"
     },
     {
       "expiresOn": "2028-03-30",
@@ -80,6 +116,24 @@
       "issuer": "Google Cloud",
       "level": "Advanced",
       "name": "Professional Cloud Developer Certification"
+    },
+    {
+      "expiresOn": "2027-01-16",
+      "id": "c8f4fbeb-e5cc-40e7-9dfc-4e428fd8a38a",
+      "imageUrl": "https://images.credly.com/images/73e93208-0df3-435d-b58c-07c8ee6019d9/blob",
+      "issuedOn": "2026-07-16",
+      "issuer": "Google Cloud",
+      "level": "Advanced",
+      "name": "Certified Partner Specialist Gemini Enterprise Agent Development"
+    },
+    {
+      "expiresOn": null,
+      "id": "d1c61450-f8ce-4877-94d9-f112b18104ff",
+      "imageUrl": "https://images.credly.com/images/b1800059-b7de-4065-851d-678287ea0720/blob",
+      "issuedOn": "2026-07-16",
+      "issuer": "Google Cloud",
+      "level": "Advanced",
+      "name": "Evaluate and Improve Agent Development Kit Agents"
     }
   ],
   "username": "nguyenducloc"
