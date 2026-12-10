@@ -55,17 +55,6 @@
 
 <table>
 <tr>
-<td width="25%"><b>Google Cloud</b></td>
-<td width="75%">
-<a href="https://www.credly.com/badges/c8f4fbeb-e5cc-40e7-9dfc-4e428fd8a38a"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/73e93208-0df3-435d-b58c-07c8ee6019d9/blob"><img alt="Certified Partner Specialist Gemini Enterprise Agent Development, issued by Google Cloud" src="https://images.credly.com/images/73e93208-0df3-435d-b58c-07c8ee6019d9/blob" width="96"></picture></a>
-<a href="https://www.credly.com/badges/7075b85f-1005-452a-9de2-9126c2cb6b8e"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/e9c45e2a-a48e-4686-99df-7de0ccd6dae7/blob"><img alt="Deploy an Agent with Agent Development Kit (ADK), issued by Google Cloud" src="https://images.credly.com/images/e9c45e2a-a48e-4686-99df-7de0ccd6dae7/blob" width="96"></picture></a>
-<a href="https://www.credly.com/badges/d1c61450-f8ce-4877-94d9-f112b18104ff"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/b1800059-b7de-4065-851d-678287ea0720/blob"><img alt="Evaluate and Improve Agent Development Kit Agents, issued by Google Cloud" src="https://images.credly.com/images/b1800059-b7de-4065-851d-678287ea0720/blob" width="96"></picture></a>
-<a href="https://www.credly.com/badges/c85be083-e1d5-41b5-ace8-1e7a527f232d"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/614465c6-1d80-4ae6-a323-753de224422a/image.png"><img alt="Professional Cloud Developer Certification, issued by Google Cloud" src="https://images.credly.com/images/614465c6-1d80-4ae6-a323-753de224422a/image.png" width="96"></picture></a>
-<a href="https://www.credly.com/badges/c56805a5-cd36-4edf-aa41-fac80a19833b"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/9a9bd5ca-b41b-41ed-82ad-43968d960f62/blob"><img alt="Accelerate Development with Antigravity, issued by Google Cloud" src="https://images.credly.com/images/9a9bd5ca-b41b-41ed-82ad-43968d960f62/blob" width="96"></picture></a>
-<a href="https://www.credly.com/badges/ad37e15a-bf02-4f1f-bc34-f0bf2c5164fe"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/08096465-cbfc-4c3e-93e5-93c5aa61f23e/image.png"><img alt="Associate Cloud Engineer Certification, issued by Google Cloud" src="https://images.credly.com/images/08096465-cbfc-4c3e-93e5-93c5aa61f23e/image.png" width="96"></picture></a>
-</td>
-</tr>
-<tr>
 <td width="25%"><b>Amazon Web Services Training and Certification</b></td>
 <td width="75%">
 <a href="https://www.credly.com/badges/a91ec8d7-61ac-4942-9602-81dd390937ee"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png"><img alt="AWS Certified Solutions Architect – Professional, issued by Amazon Web Services Training and Certification" src="https://images.credly.com/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png" width="96"></picture></a>
@@ -73,6 +62,14 @@
 <a href="https://www.credly.com/badges/3e5121d4-834c-4349-93f7-4b668289e068"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png"><img alt="AWS Certified Developer – Associate, issued by Amazon Web Services Training and Certification" src="https://images.credly.com/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png" width="96"></picture></a>
 <a href="https://www.credly.com/badges/a96d1e95-c52d-48c7-877d-00566838ce9f"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png"><img alt="AWS Certified AI Practitioner, issued by Amazon Web Services Training and Certification" src="https://images.credly.com/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" width="96"></picture></a>
 <a href="https://www.credly.com/badges/0be55577-3faf-47f8-a01d-8f87b02fb49b"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png"><img alt="AWS Certified Cloud Practitioner, issued by Amazon Web Services Training and Certification" src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="96"></picture></a>
+</td>
+</tr>
+<tr>
+<td width="25%"><b>Google Cloud</b></td>
+<td width="75%">
+<a href="https://www.credly.com/badges/c8f4fbeb-e5cc-40e7-9dfc-4e428fd8a38a"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/73e93208-0df3-435d-b58c-07c8ee6019d9/blob"><img alt="Certified partner specialist Gemini Agent development, issued by Google Cloud" src="https://images.credly.com/images/73e93208-0df3-435d-b58c-07c8ee6019d9/blob" width="96"></picture></a>
+<a href="https://www.credly.com/badges/c85be083-e1d5-41b5-ace8-1e7a527f232d"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/614465c6-1d80-4ae6-a323-753de224422a/image.png"><img alt="Professional Cloud Developer Certification, issued by Google Cloud" src="https://images.credly.com/images/614465c6-1d80-4ae6-a323-753de224422a/image.png" width="96"></picture></a>
+<a href="https://www.credly.com/badges/ad37e15a-bf02-4f1f-bc34-f0bf2c5164fe"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/08096465-cbfc-4c3e-93e5-93c5aa61f23e/image.png"><img alt="Associate Cloud Engineer Certification, issued by Google Cloud" src="https://images.credly.com/images/08096465-cbfc-4c3e-93e5-93c5aa61f23e/image.png" width="96"></picture></a>
 </td>
 </tr>
 <tr>
@@ -145,13 +142,13 @@
 <p>
 <a href="https://leetcode.com/u/nguyenducloc"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/leetcode-summary-dark.svg">
-  <img alt="LeetCode problems solved: 2,259 of 4,138. Easy 662 of 979, Medium 1,178 of 2,160, Hard 419 of 999. 3 attempting. LeetCode badges: 63 earned, featuring Guardian, 1000 Days Badge, Annual Badge 2026. Most recent: Nov LeetCoding Challenge, Nov 2026." src="assets/generated/leetcode-summary-light.svg" width="100%">
+  <img alt="LeetCode problems solved: 2,260 of 4,138. Easy 662 of 979, Medium 1,179 of 2,160, Hard 419 of 999. 3 attempting. LeetCode badges: 63 earned, featuring Guardian, 1000 Days Badge, Annual Badge 2026. Most recent: Nov LeetCoding Challenge, Nov 2026." src="assets/generated/leetcode-summary-light.svg" width="100%">
 </picture></a>
 </p>
 
 <p>
 <a href="https://leetcode.com/u/nguyenducloc"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/leetcode-heatmap-dark.svg">
-  <img alt="LeetCode submissions from Dec 10, 2025 to Dec 9, 2026: 645 submissions on 364 active days, max streak 286 days." src="assets/generated/leetcode-heatmap-light.svg" width="100%">
+  <img alt="LeetCode submissions from Dec 11, 2025 to Dec 10, 2026: 645 submissions on 364 active days, max streak 285 days." src="assets/generated/leetcode-heatmap-light.svg" width="100%">
 </picture></a>
 </p>

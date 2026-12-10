@@ -37,15 +37,6 @@
       "name": "AWS Certified Solutions Architect – Associate"
     },
     {
-      "expiresOn": null,
-      "id": "7075b85f-1005-452a-9de2-9126c2cb6b8e",
-      "imageUrl": "https://images.credly.com/images/e9c45e2a-a48e-4686-99df-7de0ccd6dae7/blob",
-      "issuedOn": "2026-07-16",
-      "issuer": "Google Cloud",
-      "level": "Advanced",
-      "name": "Deploy an Agent with Agent Development Kit (ADK)"
-    },
-    {
       "expiresOn": "2029-11-09",
       "id": "a91ec8d7-61ac-4942-9602-81dd390937ee",
       "imageUrl": "https://images.credly.com/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png",
@@ -91,15 +82,6 @@
       "name": "HashiCorp Certified: Terraform Associate (004)"
     },
     {
-      "expiresOn": null,
-      "id": "c56805a5-cd36-4edf-aa41-fac80a19833b",
-      "imageUrl": "https://images.credly.com/images/9a9bd5ca-b41b-41ed-82ad-43968d960f62/blob",
-      "issuedOn": "2026-07-16",
-      "issuer": "Google Cloud",
-      "level": "Intermediate",
-      "name": "Accelerate Development with Antigravity"
-    },
-    {
       "expiresOn": "2028-03-30",
       "id": "c6dedda7-444d-4e13-9ae2-6598c073c82c",
       "imageUrl": "https://images.credly.com/images/90c78afd-e885-4525-8f5e-e5834d8cb13d/image.png",
@@ -124,16 +106,7 @@
       "issuedOn": "2026-07-16",
       "issuer": "Google Cloud",
       "level": "Advanced",
-      "name": "Certified Partner Specialist Gemini Enterprise Agent Development"
-    },
-    {
-      "expiresOn": null,
-      "id": "d1c61450-f8ce-4877-94d9-f112b18104ff",
-      "imageUrl": "https://images.credly.com/images/b1800059-b7de-4065-851d-678287ea0720/blob",
-      "issuedOn": "2026-07-16",
-      "issuer": "Google Cloud",
-      "level": "Advanced",
-      "name": "Evaluate and Improve Agent Development Kit Agents"
+      "name": "Certified partner specialist Gemini Agent development"
     }
   ],
   "username": "nguyenducloc"
