@@ -67,7 +67,7 @@
 <tr>
 <td width="25%"><b>Google Cloud</b></td>
 <td width="75%">
-<a href="https://www.credly.com/badges/c8f4fbeb-e5cc-40e7-9dfc-4e428fd8a38a"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/73e93208-0df3-435d-b58c-07c8ee6019d9/blob"><img alt="Certified partner specialist Gemini Agent development, issued by Google Cloud" src="https://images.credly.com/images/73e93208-0df3-435d-b58c-07c8ee6019d9/blob" width="96"></picture></a>
+<a href="https://www.credly.com/badges/c8f4fbeb-e5cc-40e7-9dfc-4e428fd8a38a"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/73e93208-0df3-435d-b58c-07c8ee6019d9/blob"><img alt="Certified partner specialist Gemini Enterprise Agent development, issued by Google Cloud" src="https://images.credly.com/images/73e93208-0df3-435d-b58c-07c8ee6019d9/blob" width="96"></picture></a>
 <a href="https://www.credly.com/badges/c85be083-e1d5-41b5-ace8-1e7a527f232d"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/614465c6-1d80-4ae6-a323-753de224422a/image.png"><img alt="Professional Cloud Developer Certification, issued by Google Cloud" src="https://images.credly.com/images/614465c6-1d80-4ae6-a323-753de224422a/image.png" width="96"></picture></a>
 <a href="https://www.credly.com/badges/ad37e15a-bf02-4f1f-bc34-f0bf2c5164fe"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/08096465-cbfc-4c3e-93e5-93c5aa61f23e/image.png"><img alt="Associate Cloud Engineer Certification, issued by Google Cloud" src="https://images.credly.com/images/08096465-cbfc-4c3e-93e5-93c5aa61f23e/image.png" width="96"></picture></a>
 </td>
@@ -82,7 +82,7 @@
 <tr>
 <td width="25%"><b>IBM Professional Certification</b></td>
 <td width="75%">
-<a href="https://www.credly.com/badges/b11d2520-6967-412a-9ada-c5f9b20f1ac0"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/6f614b71-3f2e-488e-8b29-71e90d4dbf80/blob"><img alt="HashiCorp Certified: Terraform Associate (004), issued by IBM Professional Certification" src="https://images.credly.com/images/6f614b71-3f2e-488e-8b29-71e90d4dbf80/blob" width="96"></picture></a>
+<a href="https://www.credly.com/badges/b11d2520-6967-412a-9ada-c5f9b20f1ac0"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/72960b6b-e9b7-4055-a89a-947b9fbf958f/blob"><img alt="HashiCorp Certified: Terraform Associate (004), issued by IBM Professional Certification" src="https://images.credly.com/images/72960b6b-e9b7-4055-a89a-947b9fbf958f/blob" width="96"></picture></a>
 </td>
 </tr>
 <tr>
@@ -135,20 +135,20 @@
 <p>
 <a href="https://leetcode.com/u/nguyenducloc"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/leetcode-contest-dark.svg">
-  <img alt="LeetCode contest rating 2,247, level Guardian, global ranking 6,094 of 894,850, 31 contests attended. Rating history: 1,565 in 2022 to 2,247 in 2024." src="assets/generated/leetcode-contest-light.svg" width="100%">
+  <img alt="LeetCode contest rating 2,247, level Guardian, global ranking 6,121 of 895,773, 31 contests attended. Rating history: 1,565 in 2022 to 2,247 in 2024." src="assets/generated/leetcode-contest-light.svg" width="100%">
 </picture></a>
 </p>
 
 <p>
 <a href="https://leetcode.com/u/nguyenducloc"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/leetcode-summary-dark.svg">
-  <img alt="LeetCode problems solved: 2,260 of 4,138. Easy 662 of 979, Medium 1,179 of 2,160, Hard 419 of 999. 3 attempting. LeetCode badges: 63 earned, featuring Guardian, 1000 Days Badge, Annual Badge 2026. Most recent: Nov LeetCoding Challenge, Nov 2026." src="assets/generated/leetcode-summary-light.svg" width="100%">
+  <img alt="LeetCode problems solved: 2,261 of 4,138. Easy 662 of 979, Medium 1,180 of 2,160, Hard 419 of 999. 3 attempting. LeetCode badges: 63 earned, featuring Guardian, 1000 Days Badge, Annual Badge 2026. Most recent: Nov LeetCoding Challenge, Nov 2026." src="assets/generated/leetcode-summary-light.svg" width="100%">
 </picture></a>
 </p>
 
 <p>
 <a href="https://leetcode.com/u/nguyenducloc"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/leetcode-heatmap-dark.svg">
-  <img alt="LeetCode submissions from Dec 11, 2025 to Dec 10, 2026: 645 submissions on 364 active days, max streak 285 days." src="assets/generated/leetcode-heatmap-light.svg" width="100%">
+  <img alt="LeetCode submissions from Dec 12, 2025 to Dec 11, 2026: 645 submissions on 364 active days, max streak 284 days." src="assets/generated/leetcode-heatmap-light.svg" width="100%">
 </picture></a>
 </p>

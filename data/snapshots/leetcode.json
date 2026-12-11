@@ -1,6 +1,6 @@
 {
   "activeBadgeId": "10279006",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "badges": [
     {
       "category": "ANNUAL",
@@ -445,10 +445,6 @@
     }
   ],
   "calendar": [
-    {
-      "count": 1,
-      "date": "2025-12-10"
-    },
     {
       "count": 1,
       "date": "2025-12-11"
@@ -1904,15 +1900,19 @@
     {
       "count": 1,
       "date": "2026-12-10"
+    },
+    {
+      "count": 1,
+      "date": "2026-12-11"
     }
   ],
   "contest": {
     "attended": 31,
     "badge": "Guardian",
-    "globalRanking": 6094,
+    "globalRanking": 6121,
     "rating": 2247.01,
     "topPercentage": 0.72,
-    "totalParticipants": 894850
+    "totalParticipants": 895773
   },
   "difficulties": {
     "easy": {
@@ -1927,7 +1927,7 @@
     },
     "medium": {
       "attempting": 1,
-      "solved": 1179,
+      "solved": 1180,
       "total": 2160
     }
   },
@@ -1935,117 +1935,117 @@
     {
       "ratingEnd": 1200,
       "ratingStart": 0,
-      "userCount": 6282
+      "userCount": 6315
     },
     {
       "ratingEnd": 1250,
       "ratingStart": 1200,
-      "userCount": 6731
+      "userCount": 6759
     },
     {
       "ratingEnd": 1300,
       "ratingStart": 1250,
-      "userCount": 15793
+      "userCount": 15901
     },
     {
       "ratingEnd": 1350,
       "ratingStart": 1300,
-      "userCount": 36126
+      "userCount": 36255
     },
     {
       "ratingEnd": 1400,
       "ratingStart": 1350,
-      "userCount": 78129
+      "userCount": 78227
     },
     {
       "ratingEnd": 1450,
       "ratingStart": 1400,
-      "userCount": 201327
+      "userCount": 201298
     },
     {
       "ratingEnd": 1500,
       "ratingStart": 1450,
-      "userCount": 160035
+      "userCount": 160043
     },
     {
       "ratingEnd": 1550,
       "ratingStart": 1500,
-      "userCount": 110097
+      "userCount": 110121
     },
     {
       "ratingEnd": 1600,
       "ratingStart": 1550,
-      "userCount": 75881
+      "userCount": 76020
     },
     {
       "ratingEnd": 1650,
       "ratingStart": 1600,
-      "userCount": 54403
+      "userCount": 54489
     },
     {
       "ratingEnd": 1700,
       "ratingStart": 1650,
-      "userCount": 40367
+      "userCount": 40435
     },
     {
       "ratingEnd": 1750,
       "ratingStart": 1700,
-      "userCount": 30672
+      "userCount": 30647
     },
     {
       "ratingEnd": 1800,
       "ratingStart": 1750,
-      "userCount": 22628
+      "userCount": 22687
     },
     {
       "ratingEnd": 1850,
       "ratingStart": 1800,
-      "userCount": 17290
+      "userCount": 17364
     },
     {
       "ratingEnd": 1900,
       "ratingStart": 1850,
-      "userCount": 16811
+      "userCount": 16841
     },
     {
       "ratingEnd": 1950,
       "ratingStart": 1900,
-      "userCount": 11408
+      "userCount": 11428
     },
     {
       "ratingEnd": 2000,
       "ratingStart": 1950,
-      "userCount": 7457
+      "userCount": 7464
     },
     {
       "ratingEnd": 2050,
       "ratingStart": 2000,
-      "userCount": 6035
+      "userCount": 6055
     },
     {
       "ratingEnd": 2100,
       "ratingStart": 2050,
-      "userCount": 4007
+      "userCount": 4001
     },
     {
       "ratingEnd": 2150,
       "ratingStart": 2100,
-      "userCount": 3253
+      "userCount": 3274
     },
     {
       "ratingEnd": 2200,
       "ratingStart": 2150,
-      "userCount": 2751
+      "userCount": 2766
     },
     {
       "ratingEnd": 2250,
       "ratingStart": 2200,
-      "userCount": 2047
+      "userCount": 2040
     },
     {
       "ratingEnd": 9950,
       "ratingStart": 2250,
-      "userCount": 6514
+      "userCount": 6539
     }
   ],
   "history": [

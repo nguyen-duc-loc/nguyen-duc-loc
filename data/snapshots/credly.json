@@ -75,7 +75,7 @@
     {
       "expiresOn": "2028-04-01",
       "id": "b11d2520-6967-412a-9ada-c5f9b20f1ac0",
-      "imageUrl": "https://images.credly.com/images/6f614b71-3f2e-488e-8b29-71e90d4dbf80/blob",
+      "imageUrl": "https://images.credly.com/images/72960b6b-e9b7-4055-a89a-947b9fbf958f/blob",
       "issuedOn": "2026-04-01",
       "issuer": "IBM Professional Certification",
       "level": "Foundational",
@@ -106,7 +106,7 @@
       "issuedOn": "2026-07-16",
       "issuer": "Google Cloud",
       "level": "Advanced",
-      "name": "Certified partner specialist Gemini Agent development"
+      "name": "Certified partner specialist Gemini Enterprise Agent development"
     }
   ],
   "username": "nguyenducloc"
