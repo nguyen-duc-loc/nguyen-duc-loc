@@ -67,7 +67,8 @@
 <tr>
 <td width="25%"><b>Google Cloud</b></td>
 <td width="75%">
-<a href="https://www.credly.com/badges/c8f4fbeb-e5cc-40e7-9dfc-4e428fd8a38a"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/73e93208-0df3-435d-b58c-07c8ee6019d9/blob"><img alt="Certified partner specialist Gemini Enterprise Agent development, issued by Google Cloud" src="https://images.credly.com/images/73e93208-0df3-435d-b58c-07c8ee6019d9/blob" width="96"></picture></a>
+<a href="https://www.credly.com/badges/d1984d59-9078-4d80-85ae-706b60cfadf0"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/71c579e0-51fd-4247-b493-d2fa8167157a/image.png"><img alt="Professional Cloud Architect Certification, issued by Google Cloud" src="https://images.credly.com/images/71c579e0-51fd-4247-b493-d2fa8167157a/image.png" width="96"></picture></a>
+<a href="https://www.credly.com/badges/c8f4fbeb-e5cc-40e7-9dfc-4e428fd8a38a"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/28f0d4be-50e2-4d1d-99d3-603e559f7440/blob"><img alt="Certified partner specialist Gemini Agent development, issued by Google Cloud" src="https://images.credly.com/images/28f0d4be-50e2-4d1d-99d3-603e559f7440/blob" width="96"></picture></a>
 <a href="https://www.credly.com/badges/c85be083-e1d5-41b5-ace8-1e7a527f232d"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/614465c6-1d80-4ae6-a323-753de224422a/image.png"><img alt="Professional Cloud Developer Certification, issued by Google Cloud" src="https://images.credly.com/images/614465c6-1d80-4ae6-a323-753de224422a/image.png" width="96"></picture></a>
 <a href="https://www.credly.com/badges/ad37e15a-bf02-4f1f-bc34-f0bf2c5164fe"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/08096465-cbfc-4c3e-93e5-93c5aa61f23e/image.png"><img alt="Associate Cloud Engineer Certification, issued by Google Cloud" src="https://images.credly.com/images/08096465-cbfc-4c3e-93e5-93c5aa61f23e/image.png" width="96"></picture></a>
 </td>
@@ -149,6 +150,6 @@
 <p>
 <a href="https://leetcode.com/u/nguyenducloc"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/leetcode-heatmap-dark.svg">
-  <img alt="LeetCode submissions from Dec 12, 2025 to Dec 11, 2026: 645 submissions on 364 active days, max streak 284 days." src="assets/generated/leetcode-heatmap-light.svg" width="100%">
+  <img alt="LeetCode submissions from Dec 13, 2025 to Dec 12, 2026: 644 submissions on 363 active days, max streak 283 days." src="assets/generated/leetcode-heatmap-light.svg" width="100%">
 </picture></a>
 </p>

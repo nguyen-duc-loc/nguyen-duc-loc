@@ -102,11 +102,20 @@
     {
       "expiresOn": "2027-01-16",
       "id": "c8f4fbeb-e5cc-40e7-9dfc-4e428fd8a38a",
-      "imageUrl": "https://images.credly.com/images/73e93208-0df3-435d-b58c-07c8ee6019d9/blob",
+      "imageUrl": "https://images.credly.com/images/28f0d4be-50e2-4d1d-99d3-603e559f7440/blob",
       "issuedOn": "2026-07-16",
       "issuer": "Google Cloud",
       "level": "Advanced",
-      "name": "Certified partner specialist Gemini Enterprise Agent development"
+      "name": "Certified partner specialist Gemini Agent development"
+    },
+    {
+      "expiresOn": "2028-12-11",
+      "id": "d1984d59-9078-4d80-85ae-706b60cfadf0",
+      "imageUrl": "https://images.credly.com/images/71c579e0-51fd-4247-b493-d2fa8167157a/image.png",
+      "issuedOn": "2026-12-11",
+      "issuer": "Google Cloud",
+      "level": "Advanced",
+      "name": "Professional Cloud Architect Certification"
     }
   ],
   "username": "nguyenducloc"
