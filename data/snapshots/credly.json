@@ -1,15 +1,6 @@
 {
   "badges": [
     {
-      "expiresOn": "2029-11-09",
-      "id": "0be55577-3faf-47f8-a01d-8f87b02fb49b",
-      "imageUrl": "https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png",
-      "issuedOn": "2025-02-28",
-      "issuer": "Amazon Web Services Training and Certification",
-      "level": "Foundational",
-      "name": "AWS Certified Cloud Practitioner"
-    },
-    {
       "expiresOn": null,
       "id": "0c9ebd92-149f-4005-af8d-8ae03086180d",
       "imageUrl": "https://images.credly.com/images/252ed95c-8043-44f5-ae1f-6f5a6cf313c4/blob",
@@ -17,6 +8,24 @@
       "issuer": "MongoDB",
       "level": "Foundational",
       "name": "Building AI Agents with MongoDB"
+    },
+    {
+      "expiresOn": "2029-12-12",
+      "id": "16add0fa-7744-40f4-b728-37fa19360454",
+      "imageUrl": "https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png",
+      "issuedOn": "2025-02-28",
+      "issuer": "Amazon Web Services Training and Certification",
+      "level": "Foundational",
+      "name": "AWS Certified Cloud Practitioner"
+    },
+    {
+      "expiresOn": "2028-12-12",
+      "id": "2fa3db26-7340-499a-829b-d5c25b56dcc6",
+      "imageUrl": "https://images.credly.com/images/71c579e0-51fd-4247-b493-d2fa8167157a/image.png",
+      "issuedOn": "2026-12-12",
+      "issuer": "Google Cloud",
+      "level": "Advanced",
+      "name": "Professional Cloud Architect Certification"
     },
     {
       "expiresOn": "2028-06-16",
@@ -82,6 +91,15 @@
       "name": "HashiCorp Certified: Terraform Associate (004)"
     },
     {
+      "expiresOn": "2029-12-12",
+      "id": "bb947ea8-ff50-4957-953c-14851ed7086a",
+      "imageUrl": "https://images.credly.com/images/88a6405e-0f26-442a-95ed-f9b9db4c857e/blob",
+      "issuedOn": "2026-12-12",
+      "issuer": "Amazon Web Services Training and Certification",
+      "level": "Intermediate",
+      "name": "AWS Certified CloudOps Engineer – Associate"
+    },
+    {
       "expiresOn": "2028-03-30",
       "id": "c6dedda7-444d-4e13-9ae2-6598c073c82c",
       "imageUrl": "https://images.credly.com/images/90c78afd-e885-4525-8f5e-e5834d8cb13d/image.png",
@@ -107,15 +125,6 @@
       "issuer": "Google Cloud",
       "level": "Advanced",
       "name": "Certified partner specialist Gemini Agent development"
-    },
-    {
-      "expiresOn": "2028-12-11",
-      "id": "d1984d59-9078-4d80-85ae-706b60cfadf0",
-      "imageUrl": "https://images.credly.com/images/71c579e0-51fd-4247-b493-d2fa8167157a/image.png",
-      "issuedOn": "2026-12-11",
-      "issuer": "Google Cloud",
-      "level": "Advanced",
-      "name": "Professional Cloud Architect Certification"
     }
   ],
   "username": "nguyenducloc"

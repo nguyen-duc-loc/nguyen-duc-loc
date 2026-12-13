@@ -58,16 +58,17 @@
 <td width="25%"><b>Amazon Web Services Training and Certification</b></td>
 <td width="75%">
 <a href="https://www.credly.com/badges/a91ec8d7-61ac-4942-9602-81dd390937ee"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png"><img alt="AWS Certified Solutions Architect – Professional, issued by Amazon Web Services Training and Certification" src="https://images.credly.com/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png" width="96"></picture></a>
+<a href="https://www.credly.com/badges/bb947ea8-ff50-4957-953c-14851ed7086a"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/88a6405e-0f26-442a-95ed-f9b9db4c857e/blob"><img alt="AWS Certified CloudOps Engineer – Associate, issued by Amazon Web Services Training and Certification" src="https://images.credly.com/images/88a6405e-0f26-442a-95ed-f9b9db4c857e/blob" width="96"></picture></a>
 <a href="https://www.credly.com/badges/47479d9b-a0df-4b9b-a21e-131b7e2e47fd"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png"><img alt="AWS Certified Solutions Architect – Associate, issued by Amazon Web Services Training and Certification" src="https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="96"></picture></a>
 <a href="https://www.credly.com/badges/3e5121d4-834c-4349-93f7-4b668289e068"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png"><img alt="AWS Certified Developer – Associate, issued by Amazon Web Services Training and Certification" src="https://images.credly.com/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png" width="96"></picture></a>
 <a href="https://www.credly.com/badges/a96d1e95-c52d-48c7-877d-00566838ce9f"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png"><img alt="AWS Certified AI Practitioner, issued by Amazon Web Services Training and Certification" src="https://images.credly.com/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" width="96"></picture></a>
-<a href="https://www.credly.com/badges/0be55577-3faf-47f8-a01d-8f87b02fb49b"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png"><img alt="AWS Certified Cloud Practitioner, issued by Amazon Web Services Training and Certification" src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="96"></picture></a>
+<a href="https://www.credly.com/badges/16add0fa-7744-40f4-b728-37fa19360454"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png"><img alt="AWS Certified Cloud Practitioner, issued by Amazon Web Services Training and Certification" src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="96"></picture></a>
 </td>
 </tr>
 <tr>
 <td width="25%"><b>Google Cloud</b></td>
 <td width="75%">
-<a href="https://www.credly.com/badges/d1984d59-9078-4d80-85ae-706b60cfadf0"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/71c579e0-51fd-4247-b493-d2fa8167157a/image.png"><img alt="Professional Cloud Architect Certification, issued by Google Cloud" src="https://images.credly.com/images/71c579e0-51fd-4247-b493-d2fa8167157a/image.png" width="96"></picture></a>
+<a href="https://www.credly.com/badges/2fa3db26-7340-499a-829b-d5c25b56dcc6"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/71c579e0-51fd-4247-b493-d2fa8167157a/image.png"><img alt="Professional Cloud Architect Certification, issued by Google Cloud" src="https://images.credly.com/images/71c579e0-51fd-4247-b493-d2fa8167157a/image.png" width="96"></picture></a>
 <a href="https://www.credly.com/badges/c8f4fbeb-e5cc-40e7-9dfc-4e428fd8a38a"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/28f0d4be-50e2-4d1d-99d3-603e559f7440/blob"><img alt="Certified partner specialist Gemini Agent development, issued by Google Cloud" src="https://images.credly.com/images/28f0d4be-50e2-4d1d-99d3-603e559f7440/blob" width="96"></picture></a>
 <a href="https://www.credly.com/badges/c85be083-e1d5-41b5-ace8-1e7a527f232d"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/614465c6-1d80-4ae6-a323-753de224422a/image.png"><img alt="Professional Cloud Developer Certification, issued by Google Cloud" src="https://images.credly.com/images/614465c6-1d80-4ae6-a323-753de224422a/image.png" width="96"></picture></a>
 <a href="https://www.credly.com/badges/ad37e15a-bf02-4f1f-bc34-f0bf2c5164fe"><picture><source media="(prefers-color-scheme: dark)" srcset="https://images.credly.com/images/08096465-cbfc-4c3e-93e5-93c5aa61f23e/image.png"><img alt="Associate Cloud Engineer Certification, issued by Google Cloud" src="https://images.credly.com/images/08096465-cbfc-4c3e-93e5-93c5aa61f23e/image.png" width="96"></picture></a>
@@ -143,13 +144,13 @@
 <p>
 <a href="https://leetcode.com/u/nguyenducloc"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/leetcode-summary-dark.svg">
-  <img alt="LeetCode problems solved: 2,261 of 4,138. Easy 662 of 979, Medium 1,180 of 2,160, Hard 419 of 999. 3 attempting. LeetCode badges: 63 earned, featuring Guardian, 1000 Days Badge, Annual Badge 2026. Most recent: Nov LeetCoding Challenge, Nov 2026." src="assets/generated/leetcode-summary-light.svg" width="100%">
+  <img alt="LeetCode problems solved: 2,262 of 4,142. Easy 662 of 980, Medium 1,181 of 2,162, Hard 419 of 1,000. 3 attempting. LeetCode badges: 63 earned, featuring Guardian, 1000 Days Badge, Annual Badge 2026. Most recent: Nov LeetCoding Challenge, Nov 2026." src="assets/generated/leetcode-summary-light.svg" width="100%">
 </picture></a>
 </p>
 
 <p>
 <a href="https://leetcode.com/u/nguyenducloc"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/leetcode-heatmap-dark.svg">
-  <img alt="LeetCode submissions from Dec 13, 2025 to Dec 12, 2026: 644 submissions on 363 active days, max streak 283 days." src="assets/generated/leetcode-heatmap-light.svg" width="100%">
+  <img alt="LeetCode submissions from Dec 14, 2025 to Dec 13, 2026: 645 submissions on 364 active days, max streak 282 days." src="assets/generated/leetcode-heatmap-light.svg" width="100%">
 </picture></a>
 </p>
