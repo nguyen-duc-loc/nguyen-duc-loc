@@ -1,15 +1,6 @@
 {
   "badges": [
     {
-      "expiresOn": null,
-      "id": "0c9ebd92-149f-4005-af8d-8ae03086180d",
-      "imageUrl": "https://images.credly.com/images/252ed95c-8043-44f5-ae1f-6f5a6cf313c4/blob",
-      "issuedOn": "2026-10-20",
-      "issuer": "MongoDB",
-      "level": "Foundational",
-      "name": "Building AI Agents with MongoDB"
-    },
-    {
       "expiresOn": "2029-12-12",
       "id": "16add0fa-7744-40f4-b728-37fa19360454",
       "imageUrl": "https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png",
