@@ -10,6 +10,15 @@
       "name": "AWS Certified Cloud Practitioner"
     },
     {
+      "expiresOn": "2027-06-15",
+      "id": "1e02ac2a-e6eb-44e6-9a82-8cc9c8064d77",
+      "imageUrl": "https://images.credly.com/images/28f0d4be-50e2-4d1d-99d3-603e559f7440/blob",
+      "issuedOn": "2026-07-16",
+      "issuer": "Google Cloud",
+      "level": "Advanced",
+      "name": "Certified partner specialist Gemini Agent development"
+    },
+    {
       "expiresOn": "2028-12-12",
       "id": "2fa3db26-7340-499a-829b-d5c25b56dcc6",
       "imageUrl": "https://images.credly.com/images/71c579e0-51fd-4247-b493-d2fa8167157a/image.png",
@@ -53,6 +62,15 @@
       "issuer": "Amazon Web Services Training and Certification",
       "level": "Foundational",
       "name": "AWS Certified AI Practitioner"
+    },
+    {
+      "expiresOn": "2027-06-15",
+      "id": "ac811fe7-48ea-4e0e-b6df-10800298bd7e",
+      "imageUrl": "https://images.credly.com/images/44bd72a6-e2dd-41f6-aa47-01e904f6fc3b/blob",
+      "issuedOn": "2026-12-15",
+      "issuer": "Google Cloud",
+      "level": "Advanced",
+      "name": "Certified Partner Specialist Gemini Deployment"
     },
     {
       "expiresOn": "2029-03-19",
@@ -107,15 +125,6 @@
       "issuer": "Google Cloud",
       "level": "Advanced",
       "name": "Professional Cloud Developer Certification"
-    },
-    {
-      "expiresOn": "2027-01-16",
-      "id": "c8f4fbeb-e5cc-40e7-9dfc-4e428fd8a38a",
-      "imageUrl": "https://images.credly.com/images/28f0d4be-50e2-4d1d-99d3-603e559f7440/blob",
-      "issuedOn": "2026-07-16",
-      "issuer": "Google Cloud",
-      "level": "Advanced",
-      "name": "Certified partner specialist Gemini Agent development"
     }
   ],
   "username": "nguyenducloc"

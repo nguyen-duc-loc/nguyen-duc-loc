@@ -1,6 +1,6 @@
 {
   "activeBadgeId": "10279006",
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "badges": [
     {
       "category": "ANNUAL",
@@ -445,10 +445,6 @@
     }
   ],
   "calendar": [
-    {
-      "count": 1,
-      "date": "2025-12-16"
-    },
     {
       "count": 1,
       "date": "2025-12-17"
@@ -1900,6 +1896,10 @@
     {
       "count": 2,
       "date": "2026-12-15"
+    },
+    {
+      "count": 1,
+      "date": "2026-12-16"
     }
   ],
   "contest": {
@@ -1923,7 +1923,7 @@
     },
     "medium": {
       "attempting": 1,
-      "solved": 1181,
+      "solved": 1182,
       "total": 2162
     }
   },
