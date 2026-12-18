@@ -137,20 +137,20 @@
 <p>
 <a href="https://leetcode.com/u/nguyenducloc"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/leetcode-contest-dark.svg">
-  <img alt="LeetCode contest rating 2,247, level Guardian, global ranking 6,121 of 895,773, 31 contests attended. Rating history: 1,565 in 2022 to 2,247 in 2024." src="assets/generated/leetcode-contest-light.svg" width="100%">
+  <img alt="LeetCode contest rating 2,247, level Guardian, global ranking 6,134 of 896,435, 31 contests attended. Rating history: 1,565 in 2022 to 2,247 in 2024." src="assets/generated/leetcode-contest-light.svg" width="100%">
 </picture></a>
 </p>
 
 <p>
 <a href="https://leetcode.com/u/nguyenducloc"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/leetcode-summary-dark.svg">
-  <img alt="LeetCode problems solved: 2,264 of 4,143. Easy 662 of 980, Medium 1,183 of 2,162, Hard 419 of 1,001. 3 attempting. LeetCode badges: 63 earned, featuring Guardian, 1000 Days Badge, Annual Badge 2026. Most recent: Nov LeetCoding Challenge, Nov 2026." src="assets/generated/leetcode-summary-light.svg" width="100%">
+  <img alt="LeetCode problems solved: 2,265 of 4,143. Easy 662 of 980, Medium 1,183 of 2,162, Hard 420 of 1,001. 3 attempting. LeetCode badges: 63 earned, featuring Guardian, 1000 Days Badge, Annual Badge 2026. Most recent: Nov LeetCoding Challenge, Nov 2026." src="assets/generated/leetcode-summary-light.svg" width="100%">
 </picture></a>
 </p>
 
 <p>
 <a href="https://leetcode.com/u/nguyenducloc"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/leetcode-heatmap-dark.svg">
-  <img alt="LeetCode submissions from Dec 18, 2025 to Dec 17, 2026: 646 submissions on 364 active days, max streak 278 days." src="assets/generated/leetcode-heatmap-light.svg" width="100%">
+  <img alt="LeetCode submissions from Dec 19, 2025 to Dec 18, 2026: 646 submissions on 364 active days, max streak 277 days." src="assets/generated/leetcode-heatmap-light.svg" width="100%">
 </picture></a>
 </p>
