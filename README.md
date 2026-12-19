@@ -144,13 +144,13 @@
 <p>
 <a href="https://leetcode.com/u/nguyenducloc"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/leetcode-summary-dark.svg">
-  <img alt="LeetCode problems solved: 2,265 of 4,143. Easy 662 of 980, Medium 1,183 of 2,162, Hard 420 of 1,001. 3 attempting. LeetCode badges: 63 earned, featuring Guardian, 1000 Days Badge, Annual Badge 2026. Most recent: Nov LeetCoding Challenge, Nov 2026." src="assets/generated/leetcode-summary-light.svg" width="100%">
+  <img alt="LeetCode problems solved: 2,265 of 4,147. Easy 662 of 981, Medium 1,183 of 2,164, Hard 420 of 1,002. 3 attempting. LeetCode badges: 63 earned, featuring Guardian, 1000 Days Badge, Annual Badge 2026. Most recent: Nov LeetCoding Challenge, Nov 2026." src="assets/generated/leetcode-summary-light.svg" width="100%">
 </picture></a>
 </p>
 
 <p>
 <a href="https://leetcode.com/u/nguyenducloc"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/leetcode-heatmap-dark.svg">
-  <img alt="LeetCode submissions from Dec 19, 2025 to Dec 18, 2026: 646 submissions on 364 active days, max streak 277 days." src="assets/generated/leetcode-heatmap-light.svg" width="100%">
+  <img alt="LeetCode submissions from Dec 20, 2025 to Dec 19, 2026: 646 submissions on 364 active days, max streak 276 days." src="assets/generated/leetcode-heatmap-light.svg" width="100%">
 </picture></a>
 </p>
