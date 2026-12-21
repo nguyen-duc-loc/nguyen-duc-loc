@@ -16,10 +16,10 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.7",
-    "@types/node": "^26.6.6",
-    "markdownlint-cli2": "^0.24.1",
+    "@types/node": "^26.6.12",
+    "markdownlint-cli2": "^0.25.0",
     "simple-git-hooks": "^2.14.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "simple-git-hooks": {
     "pre-commit": "pnpm exec biome check --staged --no-errors-on-unmatched && pnpm typecheck"
