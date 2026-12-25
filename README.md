@@ -151,6 +151,6 @@
 <p>
 <a href="https://leetcode.com/u/nguyenducloc"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/leetcode-heatmap-dark.svg">
-  <img alt="LeetCode submissions from Dec 25, 2025 to Dec 24, 2026: 643 submissions on 364 active days, max streak 271 days." src="assets/generated/leetcode-heatmap-light.svg" width="100%">
+  <img alt="LeetCode submissions from Dec 26, 2025 to Dec 25, 2026: 642 submissions on 364 active days, max streak 270 days." src="assets/generated/leetcode-heatmap-light.svg" width="100%">
 </picture></a>
 </p>
