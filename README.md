@@ -137,7 +137,7 @@
 <p>
 <a href="https://leetcode.com/u/nguyenducloc"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/leetcode-contest-dark.svg">
-  <img alt="LeetCode contest rating 2,247, level Guardian, global ranking 6,129 of 897,632, 31 contests attended. Rating history: 1,565 in 2022 to 2,247 in 2024." src="assets/generated/leetcode-contest-light.svg" width="100%">
+  <img alt="LeetCode contest rating 2,247, level Guardian, global ranking 6,136 of 899,091, 31 contests attended. Rating history: 1,565 in 2022 to 2,247 in 2024." src="assets/generated/leetcode-contest-light.svg" width="100%">
 </picture></a>
 </p>
 
@@ -151,6 +151,6 @@
 <p>
 <a href="https://leetcode.com/u/nguyenducloc"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/leetcode-heatmap-dark.svg">
-  <img alt="LeetCode submissions from Jan 2, 2026 to Jan 1, 2027: 638 submissions on 363 active days, max streak 263 days." src="assets/generated/leetcode-heatmap-light.svg" width="100%">
+  <img alt="LeetCode submissions from Jan 3, 2026 to Jan 2, 2027: 638 submissions on 363 active days, max streak 262 days." src="assets/generated/leetcode-heatmap-light.svg" width="100%">
 </picture></a>
 </p>
